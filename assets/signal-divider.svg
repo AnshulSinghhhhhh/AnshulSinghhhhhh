@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="35" viewBox="0 0 960 35" fill="none" aria-hidden="true">
+  <defs><linearGradient id="line"><stop stop-color="#3d639b" stop-opacity=".25"/><stop offset=".53" stop-color="#779bc9"/><stop offset="1" stop-color="#3d639b" stop-opacity=".25"/></linearGradient></defs>
+  <path d="M0 17.5h412l12-7 17 14 21-14 17 7h481" stroke="url(#line)"/>
+  <path d="M0 17.5h412l12-7 17 14 21-14 17 7h481" pathLength="100" stroke="#edbc60" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="17 100" stroke-dashoffset="-42">
+    <animate attributeName="stroke-dashoffset" from="17" to="-100" dur="4.5s" repeatCount="indefinite"/>
+  </path>
+</svg>
