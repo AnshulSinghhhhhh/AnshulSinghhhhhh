@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-labelledby="title">
+  <title id="title">Anshul Singh — Applied AI and full-stack development</title>
+  <defs>
+    <linearGradient id="background" x2="960" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0c111e"/>
+      <stop offset=".56" stop-color="#10172a"/>
+      <stop offset="1" stop-color="#131332"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="960" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39465d"/>
+      <stop offset=".55" stop-color="#303658"/>
+      <stop offset="1" stop-color="#535485"/>
+    </linearGradient>
+    <linearGradient id="connections" x1="519" y1="280" x2="902" y2="69" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9bafff" stop-opacity=".12"/>
+      <stop offset=".43" stop-color="#9bafff" stop-opacity=".64"/>
+      <stop offset="1" stop-color="#7ce8ec" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="568" y1="204" x2="889" y2="175" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a8a4ff"/>
+      <stop offset=".58" stop-color="#d8fa91"/>
+      <stop offset="1" stop-color="#7ce8ec"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#4c55bc" stop-opacity=".44"/>
+      <stop offset=".62" stop-color="#4142a0" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#28296b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core-glow">
+      <stop stop-color="#ddfa9b" stop-opacity=".39"/>
+      <stop offset="1" stop-color="#a3c884" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" x="8" y="2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0h24" fill="none" stroke="#9ba6ec" stroke-opacity=".10"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".45" stop-color="#000"/>
+      <stop offset=".76" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="960" height="340" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="card">
+      <rect x="1" y="1" width="958" height="338" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .display { font-family: system-ui, "Segoe UI", sans-serif; }
+    .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+    .signal-sweep { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal-sweep { animation: sweep 4.6s ease-out both; }
+      .core { animation: illuminate 4.6s ease-in-out both; }
+      .orbit-accent { animation: orbit 4.6s ease-out both; }
+    }
+    @keyframes sweep {
+      0% { opacity: 0; stroke-dashoffset: 118; }
+      14% { opacity: 1; }
+      73% { opacity: .9; }
+      100% { opacity: 0; stroke-dashoffset: -95; }
+    }
+    @keyframes illuminate {
+      0%, 100% { opacity: .74; }
+      54% { opacity: 1; }
+    }
+    @keyframes orbit {
+      from { stroke-dashoffset: 104; }
+      to { stroke-dashoffset: 15; }
+    }
+  </style>
+
+  <g clip-path="url(#card)" aria-hidden="true">
+    <rect width="960" height="340" fill="url(#background)"/>
+    <ellipse cx="745" cy="165" rx="287" ry="231" fill="url(#halo)"/>
+    <rect width="960" height="340" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M45 298h870" stroke="#647295" stroke-opacity=".27"/>
+    <path d="M45 298h53" stroke="#cfef9d" stroke-opacity=".82"/>
+
+    <g fill="none" stroke="#909ce5">
+      <circle cx="748" cy="166" r="135" stroke-opacity=".15" stroke-dasharray="2 6"/>
+      <circle cx="748" cy="166" r="111" stroke-opacity=".22"/>
+      <circle cx="748" cy="166" r="83" stroke-opacity=".2" stroke-dasharray="3 7"/>
+      <ellipse cx="748" cy="166" rx="43" ry="111" stroke-opacity=".13" transform="rotate(25 748 166)"/>
+      <ellipse cx="748" cy="166" rx="74" ry="111" stroke-opacity=".13" transform="rotate(-39 748 166)"/>
+      <ellipse cx="748" cy="166" rx="151" ry="51" stroke-opacity=".29" transform="rotate(-29 748 166)"/>
+      <ellipse cx="748" cy="166" rx="151" ry="51" stroke-opacity=".15" transform="rotate(27 748 166)"/>
+      <circle class="orbit-accent" cx="748" cy="166" r="111" stroke="#b4aeff" stroke-opacity=".85"
+        pathLength="100" stroke-dasharray="13 87" stroke-dashoffset="15" stroke-linecap="round"/>
+    </g>
+    <g stroke="#8a9dd9" stroke-opacity=".38">
+      <path d="M742 31h12m-6-6v12 M742 301h12m-6-6v12 M607 166h12m-6-6v12 M877 166h12m-6-6v12"/>
+      <path d="M560 91h9m-4.5-4.5v9 M905 231h9m-4.5-4.5v9 M832 278h9m-4.5-4.5v9"/>
+    </g>
+
+    <path d="M560 211 625 201 650 125 693 83 748 166 818 90 879 111
+      M648 253 625 201 700 222 748 166 803 221 878 180 879 111
+      M693 83 780 52 818 90 878 180 898 247 803 221 750 274 700 222
+      M650 125 748 166 625 201 M700 222 650 125 M818 90 803 221
+      M693 83 818 90 M748 166 750 274 M648 253 700 222"
+      fill="none" stroke="url(#connections)"/>
+    <path d="M560 211 625 201 650 125 748 166 818 90 878 180" fill="none"
+      stroke="url(#signal)" stroke-opacity=".58" stroke-width="1.2" stroke-linejoin="round"/>
+    <path class="signal-sweep" d="M560 211 625 201 650 125 748 166 818 90 878 180"
+      fill="none" stroke="url(#signal)" stroke-width="3.2" pathLength="100"
+      stroke-dasharray="23 100" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g fill="#899ada">
+      <circle cx="560" cy="211" r="2.5"/>
+      <circle cx="693" cy="83" r="3.8"/>
+      <circle cx="648" cy="253" r="2.5"/>
+      <circle cx="700" cy="222" r="4"/>
+      <circle cx="780" cy="52" r="2.8"/>
+      <circle cx="750" cy="274" r="3"/>
+      <circle cx="803" cy="221" r="4.3"/>
+      <circle cx="879" cy="111" r="3"/>
+      <circle cx="898" cy="247" r="2.5"/>
+    </g>
+    <g fill="#13192f" stroke-width="1.4">
+      <circle cx="625" cy="201" r="6" stroke="#b5adff"/>
+      <circle cx="650" cy="125" r="7.5" stroke="#b5adff"/>
+      <circle cx="818" cy="90" r="6.5" stroke="#9bebed"/>
+      <circle cx="878" cy="180" r="7.5" stroke="#9bebed"/>
+    </g>
+    <g fill="#dbe4ff">
+      <circle cx="625" cy="201" r="2"/>
+      <circle cx="650" cy="125" r="2.6"/>
+      <circle cx="818" cy="90" r="2.2"/>
+      <circle cx="878" cy="180" r="2.6"/>
+    </g>
+    <g class="core" opacity=".74">
+      <circle cx="748" cy="166" r="50" fill="url(#core-glow)"/>
+      <circle cx="748" cy="166" r="27" fill="none" stroke="#d8fa91" stroke-opacity=".46"/>
+      <circle cx="748" cy="166" r="17" fill="#1f2c39" stroke="#d8fa91" stroke-width="1.4"/>
+      <path d="M748 156l10 10-10 10-10-10z" fill="#e4ffad"/>
+      <circle cx="748" cy="166" r="2.8" fill="#28342e"/>
+    </g>
+
+    <path d="M50 47l6 6-6 6-6-6z" fill="#ddfa9b"/>
+    <text class="mono" x="69" y="58" font-size="15" letter-spacing=".45" fill="#c4cfeb">@AnshulSinghhhhhh</text>
+    <text class="display" x="43" y="144" font-size="68" font-weight="720" letter-spacing="-3.7" fill="#f4f6ff">Anshul Singh</text>
+    <text class="display" x="46" y="185" font-size="25" font-weight="480" fill="#c9d4f2">Applied AI &amp; full-stack development</text>
+
+    <g class="mono" font-size="15">
+      <rect x="46" y="225" width="109" height="36" rx="8" fill="#d8fa91" fill-opacity=".09" stroke="#d8fa91" stroke-opacity=".37"/>
+      <text x="100.5" y="249" text-anchor="middle" fill="#e4ffad">AI Agents</text>
+      <rect x="165" y="225" width="153" height="36" rx="8" fill="#aaa8ff" fill-opacity=".10" stroke="#aaa8ff" stroke-opacity=".34"/>
+      <text x="241.5" y="249" text-anchor="middle" fill="#d9d7ff">RAG &amp; GraphRAG</text>
+      <rect x="328" y="225" width="71" height="36" rx="8" fill="#93e5ed" fill-opacity=".08" stroke="#93e5ed" stroke-opacity=".32"/>
+      <text x="363.5" y="249" text-anchor="middle" fill="#b3edf4">LLMs</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="339" rx="24.5" fill="none" stroke="url(#edge)"/>
+</svg>
