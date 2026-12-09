@@ -56,8 +56,8 @@ I build AI and full-stack projects with Python, from local search tools to adapt
 
 <p>
   <strong>Tooling &amp; automation</strong><br>
-  <img src="assets/cyberpunk/skills/docker.svg" width="86" height="31" alt="Docker">&nbsp;<img src="assets/cyberpunk/skills/git.svg" width="62" height="31" alt="Git">
-  <img src="assets/cyberpunk/skills/github.svg" width="86" height="31" alt="GitHub">&nbsp;<img src="assets/cyberpunk/skills/n8n.svg" width="70" height="31" alt="n8n">
+  <img src="assets/cyberpunk/skills/git-github.svg" width="152" height="31" alt="Git, GitHub">
+  <img src="assets/cyberpunk/skills/docker-n8n.svg" width="160" height="31" alt="Docker, n8n">
 </p>
 
 ## AI interests
