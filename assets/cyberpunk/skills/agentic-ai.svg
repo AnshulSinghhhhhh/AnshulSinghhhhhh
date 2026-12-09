@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="31" viewBox="0 0 109 31">
+  <title>Agentic AI</title>
+  <path d="M.5 .5H101.5L108.5 7.5V30.5H7.5L.5 23.5Z" fill="#211722" stroke="#874657"/>
+  <path d="M4 4H30V27H9L4 22Z" fill="#352031"/>
+  <g fill="#ff8292"><g transform="translate(9 7.5) scale(1)"><path d="M0 1.75C0 .784.784 0 1.75 0h3.5C6.216 0 7 .784 7 1.75v3.5A1.75 1.75 0 0 1 5.25 7H4v4a1 1 0 0 0 1 1h4v-1.25C9 9.784 9.784 9 10.75 9h3.5c.966 0 1.75.784 1.75 1.75v3.5A1.75 1.75 0 0 1 14.25 16h-3.5A1.75 1.75 0 0 1 9 14.25v-.75H5A2.5 2.5 0 0 1 2.5 11V7h-.75A1.75 1.75 0 0 1 0 5.25Zm1.75-.25a.25.25 0 0 0-.25.25v3.5c0 .138.112.25.25.25h3.5a.25.25 0 0 0 .25-.25v-3.5a.25.25 0 0 0-.25-.25Zm9 9a.25.25 0 0 0-.25.25v3.5c0 .138.112.25.25.25h3.5a.25.25 0 0 0 .25-.25v-3.5a.25.25 0 0 0-.25-.25Z"></path></g></g>
+  <text x="38" y="20" fill="#f2f7fe" font-family="system-ui, Segoe UI, sans-serif" font-weight="600" font-size="12.5">Agentic AI</text>
+</svg>
