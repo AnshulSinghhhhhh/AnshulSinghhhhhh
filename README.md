@@ -17,7 +17,7 @@
 
 I build AI and full-stack projects with Python, from local search tools to adaptive learning apps. I’m interested in how agents find evidence, how models use it, and how to make that process visible to users.
 
-## <img src="assets/arcade/mark-selected-projects.svg" width="24" height="24" alt=""> Selected projects
+## <img src="assets/arcade/mark-selected-projects.svg" width="30" height="24" alt="">Selected projects
 
 <table>
   <tbody>
@@ -36,7 +36,7 @@ I build AI and full-stack projects with Python, from local search tools to adapt
   </tbody>
 </table>
 
-## <img src="assets/arcade/mark-tech-stack.svg" width="24" height="24" alt=""> Tech stack
+## <img src="assets/arcade/mark-tech-stack.svg" width="30" height="24" alt="">Tech stack
 
 <p>
   <strong>AI &amp; retrieval</strong><br>
@@ -62,7 +62,7 @@ I build AI and full-stack projects with Python, from local search tools to adapt
   <img src="assets/cyberpunk/skills/docker-n8n.svg" width="160" height="31" alt="Docker, n8n">
 </p>
 
-## <img src="assets/arcade/mark-ai-interests.svg" width="24" height="24" alt=""> AI interests
+## <img src="assets/arcade/mark-ai-interests.svg" width="30" height="24" alt="">AI interests
 
 - **Machine learning, deep learning, and large language models (LLMs).** How models learn, where they fail, and how to evaluate them.
 - **Agent workflows.** When an agent should call a tool, retrieve more context, or stop and answer.
