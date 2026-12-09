@@ -1,40 +1,42 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="assets/cyberpunk/banner-mobile.webp">
-    <source media="(max-width: 640px)" srcset="assets/cyberpunk/banner-mobile-still.webp">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/cyberpunk/banner.webp">
-    <img src="assets/cyberpunk/banner-still.webp" width="100%" alt="Anshul Singh — applied AI and full-stack development">
-  </picture>
+  <a href="https://github.com/AnshulSinghhhhhh/AnshulSinghhhhhh/raw/refs/heads/main/assets/arcade/hero.gif" title="Open the animated banner">
+    <picture>
+      <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/arcade/hero-mobile-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/hero-still.webp">
+      <source media="(max-width: 640px)" srcset="assets/arcade/hero-mobile.gif">
+      <img src="assets/arcade/hero.gif" width="100%" alt="Anshul Singh, applied AI and full-stack development. Open the animated banner.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="#selected-projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
-  <a href="#tech-stack"><strong>Tech stack</strong></a> &nbsp;·&nbsp;
-  <a href="#ai-interests"><strong>AI interests</strong></a>
+  <a href="#selected-projects"><img src="assets/arcade/nav-selected-projects.svg" width="70" height="32" alt="Projects"></a>
+  <a href="#tech-stack"><img src="assets/arcade/nav-tech-stack.svg" width="77" height="32" alt="Tech stack"></a>
+  <a href="#ai-interests"><img src="assets/arcade/nav-ai-interests.svg" width="83" height="32" alt="AI interests"></a>
 </p>
 
 I build AI and full-stack projects with Python, from local search tools to adaptive learning apps. I’m interested in how agents find evidence, how models use it, and how to make that process visible to users.
 
-## Selected projects
+## <img src="assets/arcade/mark-selected-projects.svg" width="24" height="24" alt=""> Selected projects
 
 <table>
   <tbody>
     <tr>
-      <td align="center" width="58"><img src="assets/cyberpunk/projects/search.svg" width="36" height="36" alt=""></td>
+      <td align="center" width="72"><img src="assets/arcade/project-search.svg" width="50" height="46" alt=""></td>
       <td><strong><a href="https://github.com/AnshulSinghhhhhh/RAG_Search-">Adaptive Second Brain</a></strong><br>Search screenshots, receipts, notes, and voice memos locally. Jump from a match to the original file or audio timestamp.</td>
     </tr>
     <tr>
-      <td align="center" width="58"><img src="assets/cyberpunk/projects/graph.svg" width="36" height="36" alt=""></td>
+      <td align="center" width="72"><img src="assets/arcade/project-graph.svg" width="50" height="46" alt=""></td>
       <td><strong><a href="https://github.com/AnshulSinghhhhhh/Causal-Prerequisite-Discovery-for-Adaptive-Learning-Roadmaps">LightGAP</a></strong><br>Explore what to learn next with a prerequisite graph built in FastAPI and visualized in React Flow.</td>
     </tr>
     <tr>
-      <td align="center" width="58"><img src="assets/cyberpunk/projects/sources.svg" width="36" height="36" alt=""></td>
+      <td align="center" width="72"><img src="assets/arcade/project-sources.svg" width="50" height="46" alt=""></td>
       <td><strong><a href="https://github.com/AOSSIE-Org/Perspective">AOSSIE Perspective</a></strong><br>Open-source news analysis. I worked on <a href="https://github.com/AnshulSinghhhhhh/Perspective/commit/c513921a8f92f43dd6a8017e6b94694d30c8dcbb">scoping retrieval to the current article</a> for follow-up questions.</td>
     </tr>
   </tbody>
 </table>
 
-## Tech stack
+## <img src="assets/arcade/mark-tech-stack.svg" width="24" height="24" alt=""> Tech stack
 
 <p>
   <strong>AI &amp; retrieval</strong><br>
@@ -60,7 +62,7 @@ I build AI and full-stack projects with Python, from local search tools to adapt
   <img src="assets/cyberpunk/skills/docker-n8n.svg" width="160" height="31" alt="Docker, n8n">
 </p>
 
-## AI interests
+## <img src="assets/arcade/mark-ai-interests.svg" width="24" height="24" alt=""> AI interests
 
 - **Machine learning, deep learning, and large language models (LLMs).** How models learn, where they fail, and how to evaluate them.
 - **Agent workflows.** When an agent should call a tool, retrieve more context, or stop and answer.
@@ -68,6 +70,4 @@ I build AI and full-stack projects with Python, from local search tools to adapt
 
 [Browse repositories](https://github.com/AnshulSinghhhhhh?tab=repositories)
 
-<!-- Artwork provided by Anshul Singh. Badge layout inspired by
-     https://github.com/Ileriayo/markdown-badges and https://github.com/krizz711.
-     Icon sources and license are in assets/cyberpunk/ICON-CREDITS.md. -->
+<!-- Artwork and open-source credits are in assets/arcade/CREDITS.md. -->
