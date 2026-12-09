@@ -17,7 +17,7 @@
 
 I build AI and full-stack projects with Python, from local search tools to adaptive learning apps. I’m interested in how agents find evidence, how models use it, and how to make that process visible to users.
 
-## <img src="assets/arcade/mark-selected-projects.svg" width="30" height="24" alt="">Selected projects
+## <img src="assets/arcade/heading-selected-projects.svg" width="30" height="24" alt="">Selected projects
 
 <table>
   <tbody>
@@ -36,33 +36,33 @@ I build AI and full-stack projects with Python, from local search tools to adapt
   </tbody>
 </table>
 
-## <img src="assets/arcade/mark-tech-stack.svg" width="30" height="24" alt="">Tech stack
+## <img src="assets/arcade/heading-tech-stack.svg" width="30" height="24" alt="">Tech stack
 
 <p>
   <strong>AI &amp; retrieval</strong><br>
-  <img src="assets/cyberpunk/skills/langchain.svg" width="108" height="31" alt="LangChain">
-  <img src="assets/cyberpunk/skills/langgraph.svg" width="111" height="31" alt="LangGraph">
-  <img src="assets/cyberpunk/skills/agentic-ai.svg" width="109" height="31" alt="Agentic AI">
-  <img src="assets/cyberpunk/skills/rag.svg" width="68" height="31" alt="RAG">
-  <img src="assets/cyberpunk/skills/graphrag.svg" width="108" height="31" alt="GraphRAG">
+  <img src="assets/arcade/skills/langchain.svg" width="108" height="31" alt="LangChain">
+  <img src="assets/arcade/skills/langgraph.svg" width="111" height="31" alt="LangGraph">
+  <img src="assets/arcade/skills/agentic-ai.svg" width="109" height="31" alt="Agentic AI">
+  <img src="assets/arcade/skills/rag.svg" width="68" height="31" alt="RAG">
+  <img src="assets/arcade/skills/graphrag.svg" width="108" height="31" alt="GraphRAG">
 </p>
 
 <p>
   <strong>Full-stack development</strong><br>
-  <img src="assets/cyberpunk/skills/python.svg" width="86" height="31" alt="Python">
-  <img src="assets/cyberpunk/skills/fastapi.svg" width="91" height="31" alt="FastAPI">
-  <img src="assets/cyberpunk/skills/express.svg" width="108" height="31" alt="Express.js">
-  <img src="assets/cyberpunk/skills/react.svg" width="95" height="31" alt="React.js">
-  <img src="assets/cyberpunk/skills/sql.svg" width="64" height="31" alt="SQL">
+  <img src="assets/arcade/skills/python.svg" width="86" height="31" alt="Python">
+  <img src="assets/arcade/skills/fastapi.svg" width="91" height="31" alt="FastAPI">
+  <img src="assets/arcade/skills/express.svg" width="108" height="31" alt="Express.js">
+  <img src="assets/arcade/skills/react.svg" width="95" height="31" alt="React.js">
+  <img src="assets/arcade/skills/sql.svg" width="64" height="31" alt="SQL">
 </p>
 
 <p>
   <strong>Tooling &amp; automation</strong><br>
-  <img src="assets/cyberpunk/skills/git-github.svg" width="152" height="31" alt="Git, GitHub">
-  <img src="assets/cyberpunk/skills/docker-n8n.svg" width="160" height="31" alt="Docker, n8n">
+  <img src="assets/arcade/skills/git-github.svg" width="152" height="31" alt="Git, GitHub">
+  <img src="assets/arcade/skills/docker-n8n.svg" width="160" height="31" alt="Docker, n8n">
 </p>
 
-## <img src="assets/arcade/mark-ai-interests.svg" width="30" height="24" alt="">AI interests
+## <img src="assets/arcade/heading-ai-interests.svg" width="30" height="24" alt="">AI interests
 
 - **Machine learning, deep learning, and large language models (LLMs).** How models learn, where they fail, and how to evaluate them.
 - **Agent workflows.** When an agent should call a tool, retrieve more context, or stop and answer.

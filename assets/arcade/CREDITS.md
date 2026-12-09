@@ -5,7 +5,7 @@
 - The rotating terminal text was inspired by [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg).
 - The banner is typeset in [Silkscreen](https://github.com/google/fonts/tree/main/ofl/silkscreen) and [IBM Plex Mono](https://github.com/IBM/plex).
 - Navigation, heading, and project glyphs use [Pixelarticons](https://github.com/halfmage/pixelarticons). Its license follows.
-- See the [skill icon credits](../cyberpunk/ICON-CREDITS.md) for the Simple Icons and Octicons sources.
+- See the [skill icon credits](ICON-CREDITS.md) for the Simple Icons and Octicons sources.
 
 MIT License
 
